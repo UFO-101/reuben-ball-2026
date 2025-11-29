@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reuben College Ball 2026 Proposal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    :root {
+      --gold: #C9A962;
+      --gold-light: #E8D5A3;
+      --green-dark: #2D4A3E;
+      --green-light: #4A7C6F;
+      --cream: #FAF8F3;
+      --charcoal: #2C2C2C;
+      --warm-white: #FFFEF9;
+    }
+    
+    @page { size: A4; margin: 0; }
+    
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      line-height: 1.7;
+      font-size: 11pt;
+    }
+    
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 10mm;
+      background: var(--warm-white);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    /* Cover Page */
+    .cover {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(160deg, var(--green-dark) 0%, #1a2f28 100%);
+      color: var(--cream);
+      position: relative;
+    }
+    
+    .cover-image {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(160deg, var(--green-dark) 0%, #1a2f28 100%);
+      z-index: -1;
+    }
+    
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('Reuben_Ball_cover_image.JPG') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .cover::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.75) 100%);
+      z-index: 0;
+    }
+    
+    .cover-content {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .ornament {
+      color: var(--gold);
+      font-size: 1.8rem;
+      letter-spacing: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cover h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.5rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      color: var(--gold-light);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+    }
+
+    .cover h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      font-weight: 600;
+      margin-bottom: 2rem;
+      color: var(--warm-white);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+    }
+    
+    .cover-divider {
+      width: 120px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1.5rem auto;
+    }
+    
+    .cover-details {
+      font-size: 1rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      margin-top: 1.5rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    }
+
+    .cover-details p { margin: 0.3rem 0; }
+
+    .proposal-label {
+      margin-top: 2.5rem;
+      padding: 0.65rem 2rem;
+      border: 1px solid var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      display: inline-block;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    }
+    
+    .cover-year {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 6rem;
+      font-weight: 300;
+      color: var(--gold);
+      opacity: 0.6;
+      position: absolute;
+      bottom: 30mm;
+      right: 25mm;
+      z-index: 1;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.9);
+    }
+    
+    /* Content Pages */
+    .content-page { padding: 20mm 25mm; }
+    
+    .page-header {
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .page-header h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      letter-spacing: 0.05em;
+    }
+    
+    h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      margin: 1.5rem 0 0.6rem;
+      padding-left: 0.75rem;
+      border-left: 3px solid var(--gold);
+    }
+    
+    p {
+      margin-bottom: 0.9rem;
+      text-align: justify;
+      font-weight: 300;
+      font-size: 10.5pt;
+    }
+    
+    .highlight-box {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-light) 100%);
+      color: var(--cream);
+      padding: 1.25rem 1.5rem;
+      margin: 1.25rem 0;
+      border-radius: 4px;
+      position: relative;
+    }
+    
+    .highlight-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+      border-radius: 4px 0 0 4px;
+    }
+    
+    .stat-row {
+      display: flex;
+      justify-content: space-around;
+      margin: 1.5rem 0;
+      text-align: center;
+    }
+    
+    .stat { flex: 1; padding: 0.75rem; }
+    
+    .stat-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    
+    .stat-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--green-dark);
+      margin-top: 0.2rem;
+    }
+    
+    .photo-placeholder {
+      background: linear-gradient(135deg, #e8e4dc 0%, #d4cfc4 100%);
+      border: 2px dashed var(--gold);
+      border-radius: 4px;
+      padding: 1.5rem;
+      text-align: center;
+      color: #8a857a;
+      font-style: italic;
+      font-size: 0.85rem;
+      margin: 1.25rem 0;
+    }
+    
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin: 1.25rem 0;
+    }
+    
+    .photo-grid .photo-placeholder {
+      margin: 0;
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-grid img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .page:last-child .photo-grid img {
+      height: 280px;
+      object-position: center;
+    }
+    
+    /* Tables */
+    .budget-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 9.5pt;
+    }
+    
+    .budget-table th {
+      background: var(--green-dark);
+      color: var(--cream);
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+      font-weight: 500;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .budget-table td {
+      padding: 0.4rem 0.75rem;
+      border-bottom: 1px solid #e8e4dc;
+    }
+    
+    .budget-table tr:last-child td {
+      border-bottom: none;
+    }
+    
+    .budget-table .total-row {
+      background: var(--cream);
+      font-weight: 600;
+    }
+    
+    .budget-table .total-row td {
+      border-top: 2px solid var(--gold);
+      padding-top: 0.6rem;
+    }
+    
+    .budget-table .section-header td {
+      background: var(--gold-light);
+      font-weight: 600;
+      color: var(--green-dark);
+      font-size: 0.85rem;
+    }
+    
+    .budget-table td.amount {
+      text-align: right;
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .tables-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 1rem 0;
+    }
+    
+    .table-container h5 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+    
+    .closing-section {
+      margin-top: 1.5rem;
+      padding: 1.5rem;
+      background: var(--cream);
+      border-radius: 4px;
+      text-align: center;
+    }
+    
+    .closing-section p {
+      text-align: center;
+      font-style: italic;
+      color: var(--green-dark);
+    }
+    
+    .signature-line {
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--gold);
+      font-size: 0.85rem;
+    }
+    
+    .footer-ornament {
+      text-align: center;
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-top: 1.5rem;
+      letter-spacing: 0.5rem;
+    }
+
+    @media print {
+      .page { box-shadow: none; margin: 0; page-break-after: always; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cover Page -->
+  <div class="page cover">
+    <div class="cover-content">
+      <div class="ornament">✦ ✦ ✦</div>
+      <h1>Reuben College</h1>
+      <h2>Ball</h2>
+      <div class="cover-divider"></div>
+      <div class="cover-details">
+        <p>Saturday, 20th June 2026</p>
+        <p>Trinity Term · Week Eight</p>
+      </div>
+      <div class="proposal-label">Event Proposal</div>
+    </div>
+    <div class="cover-year">2026</div>
+  </div>
+
+  <!-- Page 2: Overview -->
+  <div class="page content-page">
+    <div class="page-header">
+      <h3>Overview</h3>
+    </div>
+    
+    <p>Following the success of last year's Reuben College Ball, we are proposing to host another ball in 2026. The Ball provides a valuable opportunity for members of the Reuben community to come together in celebration and foster a sense of belonging within our growing college. It is also a chance to increase the visibility of the college as Reuben members bring their friends from other colleges to a fresh (and less expensive) take on the classic Oxford Ball.</p>
+
+    <p>Last year's Ball provides a good precedent for this year's event. It demonstrated clear demand, with many attendees reporting it was the highlight of their social life at Reuben and Oxford at large. It also provides a solid starting point and lessons learned for the organisation of this year's event.</p>
+
+    <div class="highlight-box">
+      <p style="margin:0; text-align:center; font-weight:400;">While this proposal does not commit the College to making the Ball an annual occurrence, we see it as a step towards creating a signature celebration that Reuben can be proud of in the long term.</p>
+    </div>
+
+    <h4>Capacity &amp; Location</h4>
+    <p>This year, we intend to organise the Ball independently (i.e. not in collaboration with another college). The facilities used will be similar to last year, with entertainment and refreshments across various rooms in the college and on the grassy area in front of the College.</p>
+
+    <p>We plan on accommodating <strong>350 attendees</strong>, the same number as last year. In 2025, Reuben college members (and their guests) accounted for 170 of the attendees. We expect to match last year's ticket sales thanks to the college's student population growth and our ability to plan earlier and advertise better using media and reviews from last year's event. Note also that last year several Reuben members wanted to attend but were unable to obtain tickets because they sold out. We hope that a Reuben-only Ball will ensure that no college members are excluded from their own ball.</p>
+
+    <p>As a contingency, should there be a shortfall in ticket sales, we would consider offering small batches of tickets to members of other colleges or private halls who are not having a ball of their own this year. We have talked to several students from these colleges and there is significant initial interest. This college-exclusive batched ticket release is a common occurrence for BOPs and would allow us to adjust how many tickets we sell to other college members as we see ticket sales come in.</p>
+
+    <div class="photo-grid">
+      <img src="Reuben_Linacre_Ball_48.JPG" alt="Champagne reception">
+      <img src="Reuben_Ball_scenery.JPG" alt="Guests dining outdoors">
+    </div>
+
+    <div class="footer-ornament">✦</div>
+  </div>
+
+  <!-- Page 3: Budget -->
+  <div class="page content-page">
+    <div class="page-header">
+      <h3>Budget &amp; Financial Support</h3>
+    </div>
+
+    <p>We propose setting the average ticket price at approximately £81, which would allow for a budget roughly 10% larger than last year's. This adjustment accounts for inflation and allows for additional staff and more food variety—the two main areas we want to improve from last year's event.</p>
+
+    <h4>Year-on-Year Comparison</h4>
+    
+    <div class="tables-row">
+      <div class="table-container">
+        <h5>Last Year (2025)</h5>
+        <table class="budget-table">
+          <tr class="section-header"><td colspan="2">Income</td></tr>
+          <tr><td>Reuben Ticket Sales</td><td class="amount">£14,115</td></tr>
+          <tr><td>GCR Contribution</td><td class="amount">£500</td></tr>
+          <tr><td>Linacre Ticket Sales</td><td class="amount">£11,084</td></tr>
+          <tr><td>Linacre Contribution</td><td class="amount">£2,917</td></tr>
+          <tr class="total-row"><td>Total Income</td><td class="amount">£28,616</td></tr>
+          <tr><td colspan="2" style="height: 0.5rem;"></td></tr>
+          <tr class="section-header"><td colspan="2">Expenditure</td></tr>
+          <tr><td>Total Expenditure</td><td class="amount">-£28,107</td></tr>
+          <tr><td colspan="2" style="height: 0.5rem;"></td></tr>
+          <tr class="total-row"><td>Net Position</td><td class="amount">£509</td></tr>
+        </table>
+      </div>
+      
+      <div class="table-container">
+        <h5>This Year (2026 Forecast)</h5>
+        <table class="budget-table">
+          <tr class="section-header"><td colspan="2">Income</td></tr>
+          <tr><td>Reuben Ticket Sales</td><td class="amount">£28,450</td></tr>
+          <tr><td>Reuben Contribution</td><td class="amount">£3,000</td></tr>
+          <tr><td colspan="2" style="color: #999; font-style: italic; font-size: 0.8rem;">(Independent event—no Linacre)</td></tr>
+          <tr><td></td><td></td></tr>
+          <tr class="total-row"><td>Total Income</td><td class="amount">£31,450</td></tr>
+          <tr><td colspan="2" style="height: 0.5rem;"></td></tr>
+          <tr class="section-header"><td colspan="2">Expenditure</td></tr>
+          <tr><td>Total Expenditure (+10%)</td><td class="amount">-£30,918</td></tr>
+          <tr><td colspan="2" style="height: 0.5rem;"></td></tr>
+          <tr class="total-row"><td>Net Position</td><td class="amount">£532</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <h4>Ticket Sales Breakdown (2026 Forecast)</h4>
+    
+    <table class="budget-table">
+      <thead>
+        <tr>
+          <th>Ticket Category</th>
+          <th style="text-align: center;">Quantity</th>
+          <th style="text-align: right;">Price</th>
+          <th style="text-align: right;">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Reuben Early Bird — Wave 1</td><td style="text-align: center;">50</td><td class="amount">£70</td><td class="amount">£3,500</td></tr>
+        <tr><td>Reuben Early Bird — Wave 2</td><td style="text-align: center;">50</td><td class="amount">£75</td><td class="amount">£3,750</td></tr>
+        <tr><td>Reuben General Price</td><td style="text-align: center;">80</td><td class="amount">£80</td><td class="amount">£6,400</td></tr>
+        <tr><td>Guest — Student</td><td style="text-align: center;">140</td><td class="amount">£90</td><td class="amount">£12,600</td></tr>
+        <tr><td>Guest &amp; Alumni — Non-Student</td><td style="text-align: center;">20</td><td class="amount">£110</td><td class="amount">£2,200</td></tr>
+        <tr><td>Free Tickets (Subsidised)</td><td style="text-align: center;">10</td><td class="amount">—</td><td class="amount">—</td></tr>
+        <tr class="total-row">
+          <td>Total</td>
+          <td style="text-align: center;">350</td>
+          <td class="amount" style="font-size: 0.8rem; color: #666;">Avg: £81</td>
+          <td class="amount">£28,450</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4>Request for College Support</h4>
+    <p>To support this event, we would be grateful for a contribution of <strong>£3,000</strong> from Reuben College, matching the level of support provided by Linacre College last year. This support would make a meaningful difference in ensuring that the Ball remains both financially sustainable and of high quality.</p>
+    
+    <p>In addition to, or as part of, this contribution, we would like to set up a small fund to partially subsidise tickets for Reuben students who would like to attend the ball but are not in a financial position to purchase a ticket.</p>
+
+    <div class="footer-ornament">✦</div>
+  </div>
+
+  <!-- Page 4: Closing -->
+  <div class="page content-page">
+    <div class="page-header">
+      <h3>Conclusion</h3>
+    </div>
+
+    <p>In light of last year's success, the growth of our college community, and the benefit to student welfare and sense of belonging, we believe that hosting the 2026 Reuben College Ball would be both valuable and achievable.</p>
+    
+    <p>We would be grateful for the College's support, both financial and logistical, in helping us deliver an event that reflects Reuben's character.</p>
+
+    <div class="photo-grid">
+      <img src="Reuben_Linacre_Ball_8.JPG" alt="Candlelit staircase">
+      <img src="Reuben_Linacre_Ball_53.JPG" alt="Live musician">
+    </div>
+
+    <div class="photo-grid">
+      <img src="Reuben_Linacre_Ball_42.JPG" alt="Guests enjoying the evening">
+      <img src="Reuben_Ball_scenery_2.JPG" alt="Flowers with college architecture">
+    </div>
+
+    <div class="signature-line">
+      <p style="text-align: left; margin-bottom: 0.4rem;"><strong>Submitted by:</strong> The Ball Committee</p>
+      <p style="text-align: left; margin-bottom: 0;"><strong>Date:</strong> 26 November 2025</p>
+    </div>
+
+    <div class="footer-ornament" style="margin-top: 2.5rem;">✦ ✦ ✦</div>
+  </div>
+
+</body>
+</html>
